@@ -484,4 +484,17 @@ https://peritune.com/loop/PerituneMaterial_EpicBattle_J_loop.zip
 https://peritune.com/blog/2021/03/29/hanagoyomi2/
 https://peritune.com/music/PerituneMaterial_Hanagoyomi2.zip
 
+Combat and movement sound design
+Bellflower Vale mixes original synthetic spell layers with edited samples
+from the following CC0 1.0 collections. Samples were trimmed, resampled,
+layered, spatialized, mixed and encoded as a stereo AAC bank.
+
+RPG Audio / 50 RPG sound effects by Kenney.nl
+https://opengameart.org/node/21999
+40 CC0 water / splash / slime SFX by rubberduck
+https://opengameart.org/content/40-cc0-water-splash-slime-sfx
+https://creativecommons.org/publicdomain/zero/1.0/
+The dedication covers the contributing samples. It does not license other
+game recordings, dialogue or music.
+
 Lightweight edition. Selected texture maps were re-encoded in WebP at their original dimensions.
