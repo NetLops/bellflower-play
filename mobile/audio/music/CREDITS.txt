@@ -5,7 +5,7 @@ https://peritune.com/
 Creative Commons Attribution 4.0 International (CC BY 4.0)
 https://creativecommons.org/licenses/by/4.0/
 
-All eight pieces were published before March 2026. PeriTune confirms
+All ten pieces were published before March 2026. PeriTune confirms
 that these works remain available under CC BY 4.0.
 https://peritune.com/about/
 https://peritune.com/blog/2026/03/01/terms-update/
@@ -52,3 +52,12 @@ https://peritune.com/loop/PerituneMaterial_EpicBattle_J_loop.zip
 尾声  /  ending.m4a  /  Hanagoyomi2
 https://peritune.com/blog/2021/03/29/hanagoyomi2/
 https://peritune.com/music/PerituneMaterial_Hanagoyomi2.zip
+
+Cerulean Relics — PeriTune / Sei Mutsuki, CC BY 4.0
+https://peritune.com/blog/2023/07/21/cerulean_relics/
+https://peritune.com/music/PerituneMaterial_Cerulean_Relics.zip
+
+Firmament (Calm) — PeriTune / Sei Mutsuki, CC BY 4.0
+https://peritune.com/blog/2017/07/30/firmament/
+https://peritune.com/loop/PerituneMaterial_Firmament_Calm_loop.zip
+Cerulean Relics also wraps the reverb tail across the loop.

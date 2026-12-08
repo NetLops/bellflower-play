@@ -4,11 +4,20 @@
     <meta charset="utf-8" />
     <meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover" />
     <title data-zh="桔梗谷 · 空的旅途">Bellflower Vale · A Tale of Sora</title>
-    <link rel="preload" href="./architecture/precinct.glb" as="fetch" crossorigin />
+    <script data-online>
+      const route = new URLSearchParams(location.search)
+      const sea = route.get('voyage') === 'deep'
+      const extra = !route.has('practice') && (sea || route.get('voyage') === 'sky')
+      for (const path of extra ? ['regions/monuments', sea ? 'regions/abyss' : 'regions/zenith'] : ['architecture/precinct']) {
+        const link = document.createElement('link')
+        Object.assign(link, {rel:'preload', as:'fetch', crossOrigin:'anonymous', href:'./'+path+'.glb'})
+        document.head.append(link)
+      }
+    </script>
     <link rel="preload" href="./flora/orchard.glb" as="fetch" crossorigin />
     <link rel="icon" href="./bloom.svg" />
-    <script type="module" crossorigin src="./assets/index-BWl-xxHS.js"></script>
-    <link rel="stylesheet" crossorigin href="./assets/index-7fbkKf_A.css">
+    <script type="module" crossorigin src="./assets/index-BLX0nXIr.js"></script>
+    <link rel="stylesheet" crossorigin href="./assets/index-BxWCAbQP.css">
   </head>
   <body>
     <main id="game" aria-label="Bellflower Vale, third-person adventure"></main>
@@ -188,6 +197,12 @@
         <label>Time of day <input type="range" id="hour" min="0" max="24" step=".1" /></label>
         <label>Advance time <input type="checkbox" id="cycle" checked /></label>
         <label>Performance overlay <input type="checkbox" id="perf" /></label>
+        <section class="voyage-links">
+          <small>THE DAWNWAKE</small>
+          <p>Start the sea and sky story here with a separate save, or open the shrine coffer to visit both shores in your main journey.</p>
+          <a id="deepRoute">Nacre Deep</a> · <a id="skyRoute">Crown of Dawn</a>
+          <p><a id="mainRoute">Return to the main journey</a></p>
+        </section>
         <p><a id="practice" target="_blank" rel="noopener">Practice the boss fight</a></p>
         <p id="practiceNote">Opens a separate fight with no changes to your save.</p>
         <div id="touchHelp" class="touchOnly">

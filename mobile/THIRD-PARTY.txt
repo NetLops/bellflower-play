@@ -436,7 +436,7 @@ https://peritune.com/
 Creative Commons Attribution 4.0 International (CC BY 4.0)
 https://creativecommons.org/licenses/by/4.0/
 
-All eight pieces were published before March 2026. PeriTune confirms
+All ten pieces were published before March 2026. PeriTune confirms
 that these works remain available under CC BY 4.0.
 https://peritune.com/about/
 https://peritune.com/blog/2026/03/01/terms-update/
@@ -484,6 +484,15 @@ https://peritune.com/loop/PerituneMaterial_EpicBattle_J_loop.zip
 https://peritune.com/blog/2021/03/29/hanagoyomi2/
 https://peritune.com/music/PerituneMaterial_Hanagoyomi2.zip
 
+Cerulean Relics — PeriTune / Sei Mutsuki, CC BY 4.0
+https://peritune.com/blog/2023/07/21/cerulean_relics/
+https://peritune.com/music/PerituneMaterial_Cerulean_Relics.zip
+
+Firmament (Calm) — PeriTune / Sei Mutsuki, CC BY 4.0
+https://peritune.com/blog/2017/07/30/firmament/
+https://peritune.com/loop/PerituneMaterial_Firmament_Calm_loop.zip
+Cerulean Relics also wraps the reverb tail across the loop.
+
 Combat and movement sound design
 Bellflower Vale mixes original synthetic spell layers with edited samples
 from the following CC0 1.0 collections. Samples were trimmed, resampled,
@@ -496,6 +505,45 @@ https://opengameart.org/content/40-cc0-water-splash-slime-sfx
 https://creativecommons.org/publicdomain/zero/1.0/
 The dedication covers the contributing samples. It does not license other
 game recordings, dialogue or music.
+
+DAWNWAKE GUARDIANS
+The Nacre Oracle and Zenith Regent adapt the game's Tripo Matriarch and
+General respectively. Bellflower Vale adds original Blender regalia,
+recolors, gait corrections and spell performances. The existing character
+and motion credits above apply. Their Mandarin voices are synthetic,
+generated with Breeze-TTS-2-mlx-8bit under the game's recorded permission.
+
+DAWNWAKE SCENERY
+
+Mint dedicated the following meshes and textures to the public domain under
+CC0 1.0. The reef fish is a CC0 model from tevy. The project resized textures,
+adapted geometry and changed scale and placement. The shipwreck, hinged shell,
+turning mill and swimming motion are game adaptations. The exact source files,
+checksums and conversion settings are recorded in art/regions/shores.json.
+https://creativecommons.org/publicdomain/zero/1.0/
+
+Inn · https://mint.gg/free-3d-models/japanese-ryokan-inn
+Bath · https://mint.gg/free-3d-models/japanese-onsen-bathhouse
+Forge · https://mint.gg/free-3d-models/medieval-blacksmith-forge
+LanternStone · https://mint.gg/free-3d-models/stone-pagoda-lantern
+SkyHall · https://mint.gg/free-3d-models/japanese-buddhist-temple
+Dawnwake · https://mint.gg/free-3d-models/chinese-junk-ship
+Coconut · https://mint.gg/free-3d-models/coconut-palm-tree
+Reef · https://mint.gg/free-3d-models/coral-reef-rock
+Kelp · https://mint.gg/free-3d-models/kelp-seaweed
+Manta · https://mint.gg/free-3d-models/giant-manta-ray
+Oyster · https://mint.gg/free-3d-models/oyster-with-pearl
+Nautilus · https://mint.gg/free-3d-models/chambered-nautilus
+Ruins · https://mint.gg/free-3d-models/ancient-ruins
+Fish · https://tevy.dev/models/reef-fish
+SkyTower · https://mint.gg/free-3d-models/chinese-pagoda
+Pavilion · https://mint.gg/free-3d-models/chinese-temple-pavilion
+Mill · https://mint.gg/free-3d-models/medieval-windmill
+Balloon · https://mint.gg/free-3d-models/steampunk-airship
+
+The new court mosaics and four embroidered banners use original OpenAI
+ImageGen paintings. The region kits also reuse the credited orchard, paving,
+market and terrain sources. The other game asset terms still apply.
 
 Mobile edition. Large texture maps were reduced using Lanczos filtering.
 Foliage keeps its transparency. Packed terrain channels are filtered separately.
