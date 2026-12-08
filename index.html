@@ -1,0 +1,21 @@
+<!doctype html>
+<html lang="zh-CN">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>桔梗谷 · Bellflower Vale</title>
+<meta name="description" content="桔梗谷 · 空的旅途。打开浏览器即可游玩。Bellflower Vale, a fantasy adventure for desktop and mobile.">
+<link rel="icon" href="./desktop/bloom.svg">
+<style>body{color:#fff4d6;background:#162c36;font:18px/1.65 system-ui;text-align:center;padding:12vh 1rem}a{display:inline-block;color:inherit;border:1px solid currentColor;padding:.7rem 1.4rem;margin:.5rem;border-radius:1.6rem}</style>
+</head>
+<body>
+<img src="./desktop/bloom.svg" width="64" height="64" alt="">
+<h1>桔梗谷 · Bellflower Vale</h1>
+<a href="./desktop/">电脑版 · Desktop</a>
+<a href="./mobile/">手机版 · Mobile</a>
+<script>
+const mobile = navigator.maxTouchPoints > 0 || matchMedia('(pointer: coarse)').matches
+location.replace((mobile ? './mobile/' : './desktop/') + location.search + location.hash)
+</script>
+</body>
+</html>

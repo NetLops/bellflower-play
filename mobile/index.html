@@ -1,0 +1,232 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover" />
+    <title data-zh="桔梗谷 · 空的旅途">Bellflower Vale · A Tale of Sora</title>
+    <link rel="icon" href="./bloom.svg" />
+    <script type="module" crossorigin src="./assets/index-Agu-FZ33.js"></script>
+    <link rel="stylesheet" crossorigin href="./assets/index-BprwyyPJ.css">
+  </head>
+  <body>
+    <main id="game" aria-label="Bellflower Vale, third-person adventure"></main>
+    <div id="loading" role="status">
+      <img src="./bloom.svg" alt="" />
+      <small data-zh="星落群岛">THE STARFALL ISLES</small>
+      <h1 data-zh="桔梗谷">Bellflower Vale</h1>
+      <span id="status" data-zh="正循着星光前行……" data-unpack-zh="无法解压游戏，请重新下载原始 HTML 文件。">Following the starlight…</span>
+    </div>
+    <script>
+      // Show the right loading screen before the standalone asset payload arrives.
+      {
+        const valid = (s) => s === 'en' || s === 'zh'
+        let lang = new URLSearchParams(location.search).get('lang')
+        if (!valid(lang)) {
+          try { lang = localStorage.getItem('vale.language') } catch {}
+        }
+        if (valid(lang) ? lang === 'zh' : /^zh(?:-|$)/i.test(navigator.language)) {
+          document.documentElement.lang = 'zh-CN'
+          for (const node of document.querySelectorAll('[data-zh]')) node.textContent = node.dataset.zh
+        }
+      }
+    </script>
+    <section id="hud" hidden aria-label="Adventure">
+      <button id="map" title="Open field journal (J)" aria-label="Open field journal">
+        <canvas width="300" height="300"></canvas><b>N</b>
+      </button>
+      <div id="mission">
+        <i class="diamond"></i><small>STORY QUEST</small><strong id="title"></strong>
+        <div id="objective"></div>
+      </div>
+      <nav>
+        <button
+          data-panel="journal"
+          title="Field journal (J)"
+          aria-label="Field journal"
+          data-icon="book"
+        ></button
+        ><button
+          id="portrait"
+          title="Character studio (C)"
+          aria-label="Character studio"
+          data-icon="person"
+        ></button
+        ><button
+          data-panel="settings"
+          title="Settings and controls (Esc)"
+          aria-label="Settings and controls"
+          data-icon="gear"
+        ></button>
+      </nav>
+      <div id="location">
+        <small>THE STARFALL ISLES</small>
+        <h1>Bellflower Vale</h1>
+        <div class="rule">✦</div>
+      </div>
+      <div id="way"><i class="diamond"></i><span></span></div>
+      <div id="danger" role="status"></div>
+      <div id="chain"></div>
+      <div id="toast" role="status"></div>
+      <div id="speech" aria-live="polite"></div>
+      <button id="prompt" hidden><kbd>E</kbd> <span></span></button>
+      <div id="vitals">
+        <img id="likeness" alt="" width="62" height="62" />
+        <div>
+          <div id="name">Sora <span id="health"></span></div>
+          <div class="bar"><i id="hp"></i></div>
+          <div class="bar slim"><i id="energy"></i></div>
+        </div>
+      </div>
+      <div id="stick" class="touchOnly" role="group" aria-label="Movement stick"><i></i></div>
+      <div id="touchExtras" class="touchOnly">
+        <button id="social" data-icon="social" aria-label="Gestures" aria-controls="socialMenu" aria-expanded="false"></button>
+        <div id="socialMenu" hidden>
+          <button data-gesture="greet">Greet</button>
+          <button data-gesture="dance">Dance</button>
+        </div>
+      </div>
+      <div id="abilities">
+        <button data-action="dodge" data-icon="dash" title="Dodge (F)" aria-label="Dodge">
+          <kbd>F</kbd>
+        </button>
+        <button data-action="skill" data-icon="star" title="Star pulse (Q)" aria-label="Star pulse">
+          <kbd>Q</kbd>
+        </button>
+        <button
+          data-action="attack"
+          data-icon="cast"
+          title="Tap to chain, hold K for three casts, or cast mid-jump"
+          aria-label="Cast"
+        >
+          <kbd>K</kbd>
+        </button>
+        <button class="touchOnly" data-action="jump" data-icon="jump" aria-label="Jump"><kbd>Jump</kbd></button>
+        <button class="touchOnly" data-action="roll" data-icon="roll" aria-label="Rolling dodge"><kbd>Roll</kbd></button>
+        <button class="touchOnly" data-action="charge" data-icon="charge" aria-label="Hold for charged cast" hidden><kbd>Charge</kbd></button>
+        <button class="touchOnly" data-action="ultimate" data-icon="nova" aria-label="Unleash nova" hidden><kbd>Nova</kbd></button>
+      </div>
+      <div id="hint">
+        <kbd>WASD</kbd> Move &nbsp; <kbd>Drag</kbd> Look &nbsp; <kbd>Space</kbd> Jump &nbsp;
+        <kbd>Esc</kbd> Controls
+      </div>
+    </section>
+    <section id="studio" hidden aria-label="Character studio">
+      <header>
+        <small>THE STARFALL ISLES</small>
+        <h1>Sora</h1>
+        <div class="models">
+          <select id="roster" aria-label="Character"><option value="sora">Sora</option></select>
+          <select id="clip" aria-label="Animation" hidden></select>
+        </div>
+        <span id="pose"></span>
+        <p class="studioHint">Drag to turn · Scroll to zoom</p>
+      </header>
+      <button id="back">Return to game &nbsp; C</button>
+      <footer id="views"></footer>
+    </section>
+    <pre id="stats" hidden></pre>
+    <dialog id="panel">
+      <button id="close" aria-label="Close">×</button>
+      <section id="journal">
+        <div class="chart">
+          <small>THE STARFALL ISLES</small>
+          <h2>Bellflower Vale</h2>
+          <canvas width="500" height="500" aria-label="Map of the vale, north at the top"></canvas>
+          <div class="legend">
+            <span>▲ &nbsp; Sora</span><span>◆ &nbsp; Quest</span><span>✿ &nbsp; Grove</span>
+          </div>
+        </div>
+        <div class="entry">
+          <small>TRAVELER’S RECORD</small>
+          <h2>Field journal</h2>
+          <div class="painting" role="img" aria-label="Irises at Yatsuhashi by Ogata Kōrin"></div>
+          <small>STORY QUEST</small>
+          <h3 id="questName"></h3>
+          <p id="task"></p>
+          <small>KEEPSAKES</small>
+          <p id="bag"></p>
+          <div class="row"><button id="save">Save game</button><button id="load">Load save</button></div>
+          <p id="saved" role="status"></p>
+        </div>
+      </section>
+      <section id="settings">
+        <small>BELLFLOWER VALE</small>
+        <h2>Settings &amp; controls</h2>
+        <label>Language · 语言
+          <select id="language" aria-describedby="languageNote">
+            <option value="en" lang="en">English</option>
+            <option value="zh" lang="zh-CN">简体中文</option>
+          </select>
+        </label>
+        <p id="languageNote">Changing language saves your adventure and reloads the game. Practice restarts.</p>
+        <label
+          >Graphics
+          <select id="quality">
+            <option value="Low">Low</option>
+            <option value="Medium">Medium</option>
+            <option value="High">High</option>
+            <option value="Ultra">Ultra</option>
+          </select></label
+        >
+        <button id="apply" hidden>Save and reload graphics</button>
+        <label>Sound <input type="checkbox" id="audio" checked /></label>
+        <label>Music <input type="range" id="musicVolume" min="0" max="100" /></label>
+        <label>Voice <input type="range" id="voiceVolume" min="0" max="100" /></label>
+        <label>Sound effects <input type="range" id="effectsVolume" min="0" max="100" /></label>
+        <p>Mandarin voices generated with Breeze-TTS-2. Music by PeriTune.</p>
+        <label
+          >Weather
+          <select id="weather">
+            <option value="auto">Valley cycle</option>
+            <option value="clear">Clear</option>
+            <option value="rain">Rain</option>
+            <option value="snow">Snow flurry</option>
+          </select>
+        </label>
+        <label>Time of day <input type="range" id="hour" min="0" max="24" step=".1" /></label>
+        <label>Advance time <input type="checkbox" id="cycle" checked /></label>
+        <label>Performance overlay <input type="checkbox" id="perf" /></label>
+        <p><a id="practice" target="_blank" rel="noopener">Practice the boss fight</a></p>
+        <p id="practiceNote">Opens a separate fight with no changes to your save.</p>
+        <div id="touchHelp" class="touchOnly">
+          <p>Drag the stick to move. Ease it forward to walk, push farther to run and reach the rim to sprint.</p>
+          <p>Drag the scene to look around. Pinch with two fingers to zoom. Tap the nearby action prompt to interact.</p>
+          <p>Hold Cast to chain spells. Tap Jump then Cast for an aerial spell. Dodge and Roll interrupt casting.</p>
+          <p>Tap the hand to greet or dance. Tap the minimap for quests, saves and travel.</p>
+          <p>After earning the Dawn charm, hold Charge until full and release. Tap Nova at full resonance.</p>
+        </div>
+        <dl>
+          <dt>Move / walk / sprint</dt>
+          <dd>WASD / hold Z / Shift</dd>
+          <dt>Look / zoom</dt>
+          <dd>Drag or arrows / scroll</dd>
+          <dt>Jump / dodge</dt>
+          <dd>Space / F</dd>
+          <dt>Rolling dodge</dt>
+          <dd>Shift + F</dd>
+          <dt>Greet / dance</dt>
+          <dd>G / B · Nearby people join in</dd>
+          <dt>Three-cast combo</dt>
+          <dd>Hold K or tap cast repeatedly</dd>
+          <dt>Aerial cast / star pulse</dt>
+          <dd>Cast mid-jump / Q</dd>
+          <dt>Interact / journal &amp; saves</dt>
+          <dd>E / J</dd>
+          <dt>World map / travel</dt>
+          <dd>M · Travel opens after the dawn charm</dd>
+          <dt>Charged cast / nova</dt>
+          <dd>Hold and release R / T · After the dawn charm</dd>
+          <dt>Character and boss studio / hide interface</dt>
+          <dd>C / H</dd>
+          <dt>Pause or resume</dt>
+          <dd>Esc</dd>
+        </dl>
+        <p><button id="otherHero">Switch to the original Sora</button></p>
+        <p id="backend"></p>
+        <a id="credits" href="./THIRD-PARTY.txt" download="Bellflower-Vale-Credits.txt"
+          >Download credits and licenses</a
+        >
+      </section>
+    </dialog>
+  </body>
+</html>

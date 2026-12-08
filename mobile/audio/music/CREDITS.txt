@@ -1,0 +1,54 @@
+BELLFLOWER VALE   /   MUSIC   /   桔梗谷配乐
+
+Music © PeriTune / Sei Mutsuki (むつき醒)
+https://peritune.com/
+Creative Commons Attribution 4.0 International (CC BY 4.0)
+https://creativecommons.org/licenses/by/4.0/
+
+All eight pieces were published before March 2026. PeriTune confirms
+that these works remain available under CC BY 4.0.
+https://peritune.com/about/
+https://peritune.com/blog/2026/03/01/terms-update/
+
+For this game we adjusted levels, smoothed loop boundaries, appended
+a one-second overlap and encoded the free Ogg recordings as stereo AAC.
+Hanagoyomi2 also has a shorter quiet lead and tail. The music edits are
+available under the same license. Keep credit, links and change notes
+when sharing. No endorsement by the composer is implied. This grant
+covers the music only.
+
+八首配乐均由 PeriTune（むつき醒）创作，按 CC BY 4.0 授权。
+游戏版调整了音量和循环接缝，附加一秒重复片段并转为双声道 AAC。
+片尾曲另缩短了首尾静音。转载时请保留署名、链接和改动说明。
+
+桔梗谷  /  vale.m4a  /  Taohua
+https://peritune.com/blog/2021/03/03/taohua/
+https://peritune.com/loop/PerituneMaterial_Taohua_loop.zip
+
+翠林树海  /  forest.m4a  /  Nocturnal Bloom
+https://peritune.com/blog/2024/04/25/nocturnal_bloom/
+https://peritune.com/music/Peritune_Nocturnal_Bloom.zip
+
+霜璃高地  /  frost.m4a  /  Morning Snowfields
+https://peritune.com/blog/2026/01/02/morning_snowfields/
+https://peritune.com/music/Peritune_Morning_Snowfields.zip
+
+烬落火山口  /  forge.m4a  /  Steam Fortress
+https://peritune.com/blog/2020/05/15/steam_fortress/
+https://peritune.com/loop/PerituneMaterial_Steam_Fortress_loop.zip
+
+月照群岛  /  sea.m4a  /  Mystic Tides
+https://peritune.com/blog/2024/07/30/mystic_tides/
+https://peritune.com/music/Peritune_Mystic_Tides.zip
+
+战斗  /  combat.m4a  /  Amenoshita3
+https://peritune.com/blog/2020/08/13/amenoshita3/
+https://peritune.com/loop/PerituneMaterial_Amenoshita3_loop.zip
+
+首领  /  boss.m4a  /  EpicBattle_J
+https://peritune.com/blog/2021/09/16/epicbattle_j/
+https://peritune.com/loop/PerituneMaterial_EpicBattle_J_loop.zip
+
+尾声  /  ending.m4a  /  Hanagoyomi2
+https://peritune.com/blog/2021/03/29/hanagoyomi2/
+https://peritune.com/music/PerituneMaterial_Hanagoyomi2.zip

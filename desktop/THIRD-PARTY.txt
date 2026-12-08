@@ -1,0 +1,487 @@
+Three.js
+The MIT License
+
+Copyright © 2010-2026 three.js authors
+
+Permission is hereby granted, free of charge, to any person obtaining a copy
+of this software and associated documentation files (the "Software"), to deal
+in the Software without restriction, including without limitation the rights
+to use, copy, modify, merge, publish, distribute, sublicense, and/or sell
+copies of the Software, and to permit persons to whom the Software is
+furnished to do so, subject to the following conditions:
+
+The above copyright notice and this permission notice shall be included in
+all copies or substantial portions of the Software.
+
+THE SOFTWARE IS PROVIDED "AS IS", WITHOUT WARRANTY OF ANY KIND, EXPRESS OR
+IMPLIED, INCLUDING BUT NOT LIMITED TO THE WARRANTIES OF MERCHANTABILITY,
+FITNESS FOR A PARTICULAR PURPOSE AND NONINFRINGEMENT. IN NO EVENT SHALL THE
+AUTHORS OR COPYRIGHT HOLDERS BE LIABLE FOR ANY CLAIM, DAMAGES OR OTHER
+LIABILITY, WHETHER IN AN ACTION OF CONTRACT, TORT OR OTHERWISE, ARISING FROM,
+OUT OF OR IN CONNECTION WITH THE SOFTWARE OR THE USE OR OTHER DEALINGS IN
+THE SOFTWARE.
+
+Meshoptimizer decoder
+MIT License
+
+Copyright (c) 2016-2026 Arseny Kapoulkine
+
+Permission is hereby granted, free of charge, to any person obtaining a copy
+of this software and associated documentation files (the "Software"), to deal
+in the Software without restriction, including without limitation the rights
+to use, copy, modify, merge, publish, distribute, sublicense, and/or sell
+copies of the Software, and to permit persons to whom the Software is
+furnished to do so, subject to the following conditions:
+
+The above copyright notice and this permission notice shall be included in all
+copies or substantial portions of the Software.
+
+THE SOFTWARE IS PROVIDED "AS IS", WITHOUT WARRANTY OF ANY KIND, EXPRESS OR
+IMPLIED, INCLUDING BUT NOT LIMITED TO THE WARRANTIES OF MERCHANTABILITY,
+FITNESS FOR A PARTICULAR PURPOSE AND NONINFRINGEMENT. IN NO EVENT SHALL THE
+AUTHORS OR COPYRIGHT HOLDERS BE LIABLE FOR ANY CLAIM, DAMAGES OR OTHER
+LIABILITY, WHETHER IN AN ACTION OF CONTRACT, TORT OR OTHERWISE, ARISING FROM,
+OUT OF OR IN CONNECTION WITH THE SOFTWARE OR THE USE OR OTHER DEALINGS IN THE
+SOFTWARE.
+
+Basis Universal transcoder
+See basis/LICENSE.txt and basis/NOTICE.txt for the Apache 2.0 license and attribution.
+
+Art and motion sources
+The Poly Haven surfaces, HDR environment and selected plant and stone meshes
+are available under CC0 1.0. The retargeted arm data derives from the
+Quaternius Universal Animation Library 1 and 2, Standard, CC0 1.0.
+Retargeted, resampled and blended on Sora.
+https://polyhaven.com/license
+https://quaternius.com/packs/universalanimationlibrary.html
+https://quaternius.com/packs/universalanimationlibrary2.html
+https://creativecommons.org/publicdomain/zero/1.0/
+The source delivery includes detailed artist and file credits in docs/assets.md.
+These permissions apply to the identified source assets.
+
+Adapted motion capture
+Open Motion Project, ACCAD / The Ohio State University, Female 1.
+https://accad.osu.edu/research/motion-lab/mocap-system-and-data
+Creative Commons Attribution 3.0 Unported
+https://creativecommons.org/licenses/by/3.0/
+Clips were trimmed, aligned to travel, retargeted, looped, mirrored and
+blended with other animation. See art/hero/ACCAD.md in the source delivery.
+
+Character face topology and expression source
+Sendagaya Shino by pixiv, CC0 1.0, modified for Sora.
+https://vroid.pixiv.help/hc/en-us/articles/360013482714-Sendagaya-Shino
+
+The source delivery records original file URLs, changes and license terms
+in docs/rights.md. No endorsement by the credited creators is implied.
+
+KTX-Parse and zstddec, included through the Three.js KTX2 loader
+https://github.com/donmccurdy/KTX-Parse
+https://github.com/donmccurdy/zstddec
+
+The MIT License (MIT)
+
+Copyright (c) 2020 Don McCurdy
+
+Permission is hereby granted, free of charge, to any person obtaining a copy
+of this software and associated documentation files (the "Software"), to deal
+in the Software without restriction, including without limitation the rights
+to use, copy, modify, merge, publish, distribute, sublicense, and/or sell
+copies of the Software, and to permit persons to whom the Software is
+furnished to do so, subject to the following conditions:
+
+The above copyright notice and this permission notice shall be included in all
+copies or substantial portions of the Software.
+
+THE SOFTWARE IS PROVIDED "AS IS", WITHOUT WARRANTY OF ANY KIND, EXPRESS OR
+IMPLIED, INCLUDING BUT NOT LIMITED TO THE WARRANTIES OF MERCHANTABILITY,
+FITNESS FOR A PARTICULAR PURPOSE AND NONINFRINGEMENT. IN NO EVENT SHALL THE
+AUTHORS OR COPYRIGHT HOLDERS BE LIABLE FOR ANY CLAIM, DAMAGES OR OTHER
+LIABILITY, WHETHER IN AN ACTION OF CONTRACT, TORT OR OTHERWISE, ARISING FROM,
+OUT OF OR IN CONNECTION WITH THE SOFTWARE OR THE USE OR OTHER DEALINGS IN THE
+SOFTWARE.
+
+***
+
+BSD License
+
+For Zstandard software
+
+Copyright (c) 2016-present, Yann Collet, Facebook, Inc. All rights reserved.
+
+Redistribution and use in source and binary forms, with or without modification,
+are permitted provided that the following conditions are met:
+
+ * Redistributions of source code must retain the above copyright notice, this
+ list of conditions and the following disclaimer.
+
+ * Redistributions in binary form must reproduce the above copyright notice,
+ this list of conditions and the following disclaimer in the documentation
+ and/or other materials provided with the distribution.
+
+ * Neither the name Facebook nor the names of its contributors may be used to
+ endorse or promote products derived from this software without specific
+ prior written permission.
+
+THIS SOFTWARE IS PROVIDED BY THE COPYRIGHT HOLDERS AND CONTRIBUTORS "AS IS" AND
+ANY EXPRESS OR IMPLIED WARRANTIES, INCLUDING, BUT NOT LIMITED TO, THE IMPLIED
+WARRANTIES OF MERCHANTABILITY AND FITNESS FOR A PARTICULAR PURPOSE ARE
+DISCLAIMED. IN NO EVENT SHALL THE COPYRIGHT HOLDER OR CONTRIBUTORS BE LIABLE FOR
+ANY DIRECT, INDIRECT, INCIDENTAL, SPECIAL, EXEMPLARY, OR CONSEQUENTIAL DAMAGES
+(INCLUDING, BUT NOT LIMITED TO, PROCUREMENT OF SUBSTITUTE GOODS OR SERVICES;
+LOSS OF USE, DATA, OR PROFITS; OR BUSINESS INTERRUPTION) HOWEVER CAUSED AND ON
+ANY THEORY OF LIABILITY, WHETHER IN CONTRACT, STRICT LIABILITY, OR TORT
+(INCLUDING NEGLIGENCE OR OTHERWISE) ARISING IN ANY WAY OUT OF THE USE OF THIS
+SOFTWARE, EVEN IF ADVISED OF THE POSSIBILITY OF SUCH DAMAGE.
+
+Additional Zstandard notice from the Basis Universal distribution
+https://github.com/BinomialLLC/basis_universal/tree/master/zstd
+
+BSD License
+
+For Zstandard software
+
+Copyright (c) 2016-present, Facebook, Inc. All rights reserved.
+
+Redistribution and use in source and binary forms, with or without modification,
+are permitted provided that the following conditions are met:
+
+ * Redistributions of source code must retain the above copyright notice, this
+   list of conditions and the following disclaimer.
+
+ * Redistributions in binary form must reproduce the above copyright notice,
+   this list of conditions and the following disclaimer in the documentation
+   and/or other materials provided with the distribution.
+
+ * Neither the name Facebook nor the names of its contributors may be used to
+   endorse or promote products derived from this software without specific
+   prior written permission.
+
+THIS SOFTWARE IS PROVIDED BY THE COPYRIGHT HOLDERS AND CONTRIBUTORS "AS IS" AND
+ANY EXPRESS OR IMPLIED WARRANTIES, INCLUDING, BUT NOT LIMITED TO, THE IMPLIED
+WARRANTIES OF MERCHANTABILITY AND FITNESS FOR A PARTICULAR PURPOSE ARE
+DISCLAIMED. IN NO EVENT SHALL THE COPYRIGHT HOLDER OR CONTRIBUTORS BE LIABLE FOR
+ANY DIRECT, INDIRECT, INCIDENTAL, SPECIAL, EXEMPLARY, OR CONSEQUENTIAL DAMAGES
+(INCLUDING, BUT NOT LIMITED TO, PROCUREMENT OF SUBSTITUTE GOODS OR SERVICES;
+LOSS OF USE, DATA, OR PROFITS; OR BUSINESS INTERRUPTION) HOWEVER CAUSED AND ON
+ANY THEORY OF LIABILITY, WHETHER IN CONTRACT, STRICT LIABILITY, OR TORT
+(INCLUDING NEGLIGENCE OR OTHERWISE) ARISING IN ANY WAY OUT OF THE USE OF THIS
+SOFTWARE, EVEN IF ADVISED OF THE POSSIBILITY OF SUCH DAMAGE.
+
+God rays
+The game uses the Three.js r187 GodraysNode implementation. Its source
+credits three-good-godrays. This is the upstream project's notice.
+https://github.com/Ameobea/three-good-godrays
+
+Copyright © 2022 Casey Primozic
+
+Adapted from original code (https://github.com/N8python/goodGodRays)
+by https://github.com/n8python
+
+This software is provided 'as-is', without any express or implied warranty. In
+no event will the authors be held liable for any damages arising from the use of
+this software.
+
+Permission is granted to anyone to use this software for any purpose, including
+commercial applications, and to alter it and redistribute it freely, subject to
+the following restrictions:
+
+1. The origin of this software must not be misrepresented; you must not claim
+   that you wrote the original software. If you use this software in a product,
+   an acknowledgment in the product documentation would be appreciated but is
+   not required.
+
+2. Altered source versions must be plainly marked as such, and must not be
+   misrepresented as being the original software.
+
+3. This notice may not be removed or altered from any source distribution.
+
+Dawn coffer
+Adapted from the flat chest in Fantasy Treasure Chest Kit, Free Game 3D Assets.
+https://3d.freegameui.net/en/models/fantasy-treasure-chest-kit
+https://3d.freegameui.net/en/license
+CC0 1.0 Universal. Rescaled, retextured, consolidated and fitted to the shrine.
+
+Yuzu's mantle and Hush's sleeves
+Details of Yachigusa designs attributed to Ueno Seiko, published by Honda
+Unkindo circa 1902. Digitized by Smithsonian Libraries and Archives.
+The Public Domain Review records US public domain status and no additional
+rights in the digital copies. Adapted as projected garment textures.
+https://publicdomainreview.org/collection/unkindo-kimono-designs/
+https://pdr-assets.b-cdn.net/collections/unkindo-kimono-designs/yachigusav15ueno_0014.jpeg
+https://pdr-assets.b-cdn.net/collections/unkindo-kimono-designs/yachigusav8ueno_0005.jpeg
+
+Vale bell
+Adapted from BL_Bell, Free Game 3D Assets, CC0 1.0 Universal.
+Rescaled, relit through revised bronze maps, and fitted with new ornaments.
+https://3d.freegameui.net/en/models/town-buddhist-temple-gate-hall-kit
+https://3d.freegameui.net/en/license
+
+Precinct, valley and water additions
+The following sources allow commercial adaptation and redistribution under
+CC0 1.0 Universal. https://creativecommons.org/publicdomain/zero/1.0/
+
+The Metropolitan Museum of Art, Open Access. Cropped for painted doors,
+shop curtains and lantern silk.
+https://www.metmuseum.org/about-the-met/policies-and-documents/open-access
+Suzuki Kiitsu, Irises. https://www.metmuseum.org/art/collection/search/853219
+Ogata Korin, Irises at Yatsuhashi. https://www.metmuseum.org/art/collection/search/39664
+Japanese textile with cranes and chrysanthemums, maker unrecorded.
+https://www.metmuseum.org/art/collection/search/66208
+
+Poly Haven. Models, scans and surfaces adapted for game scale and materials.
+https://polyhaven.com/license
+James Ray Cock, https://polyhaven.com/a/antique_ceramic_vase_01
+Charlotte Baglioni, https://polyhaven.com/a/sakura_bark
+Charlotte Baglioni, https://polyhaven.com/a/japanese_zelkova_bark
+Rob Tuytel and Rico Cilliers, https://polyhaven.com/a/fir_tree_01
+Dario Barresi and Rico Cilliers, https://polyhaven.com/a/rock_face_02
+Rico Cilliers, https://polyhaven.com/a/shrub_01
+Rico Cilliers, https://polyhaven.com/a/shrub_sorrel_01
+Rico Cilliers, https://polyhaven.com/a/lichen_rock
+Jenelle van Heerden, https://polyhaven.com/a/flower_heliophila
+
+Mint, Pink Water Lily. Simplified and fitted to the shore.
+https://mint.gg/free-3d-models/pink-water-lily
+Caustic textures, submitted by Calinou to OpenGameArt. First frame converted
+and sampled in motion. https://opengameart.org/content/caustic-textures
+
+Spirit and offering additions
+Mint, CC0 1.0 Universal. Edited, fitted, recolored and repacked for Bellflower Vale.
+https://mint.gg/free-3d-models/kitsune-nine-tailed-fox
+https://mint.gg/free-3d-models/white-lotus-flower
+https://mint.gg/free-3d-models/gold-coin-treasure-pile
+https://creativecommons.org/publicdomain/zero/1.0/
+
+Free production pass · additional sources, CC0 1.0 Universal
+https://creativecommons.org/publicdomain/zero/1.0/
+
+Moon Crane costume and portrait
+The current robe uses two Japanese silk fragments by unidentified makers,
+The Metropolitan Museum of Art, Open Access. The phoenix and lattice
+details were cropped and recolored. Both reproductions are CC0.
+https://www.metmuseum.org/art/collection/search/65902
+https://www.metmuseum.org/art/collection/search/65880
+The earlier costume also used https://www.metmuseum.org/art/collection/search/65900
+The crane and waves illustration, new hair, garment designs and custom iris
+are project artwork. The adapted pixiv face, motion credits and license
+terms above still apply. See docs/sora.md for sources and modifications.
+
+The journal and loading screen also use Ogata Korin's Eight Bridges, credited above.
+
+Free Game 3D Assets. Edited, recolored and fitted to the valley in Blender.
+https://3d.freegameui.net/en/license
+https://3d.freegameui.net/en/models/town-shrine-komainu-pair
+https://3d.freegameui.net/en/models/town-shrine-stone-lantern-chozubachi
+https://3d.freegameui.net/en/models/restaurant-wagashi-tea-house
+https://3d.freegameui.net/en/models/period-wagasa-kit
+https://3d.freegameui.net/en/models/nature-tree-cherry-kit
+https://3d.freegameui.net/en/models/nature-tree-japan-conifer-kit
+https://3d.freegameui.net/en/models/nature-flower-kit
+https://3d.freegameui.net/en/models/nature-grass-reed-kit
+https://3d.freegameui.net/en/models/nature-fern-kit
+https://3d.freegameui.net/en/materials/ground-moss-sugigoke-star-leaf-cushions
+https://3d.freegameui.net/en/materials/ground-forest-dirt-path-small-stones-brown
+
+Namaqualand Cliff 01, Jenelle van Heerden and Rico Cilliers, Poly Haven.
+Simplified and fitted to the eastern ridge.
+https://polyhaven.com/a/namaqualand_cliff_01
+
+Toon Waterfall, doodlebuilt. Reworked mesh and animated texture.
+https://opengameart.org/content/toon-waterfall
+Water Pack 1, Waterfall 2, TheDikTatorTot. Converted for spray and clouds.
+https://opengameart.org/content/water-pack-1-waterfall-2-382pxpng
+
+Shrine goblin
+The project owner supplied the Tripo OBJ and color texture for integration in this game.
+Source ID f8a43686-5c9f-46b7-9ab7-911bb17e1379.
+The skeleton, skin weights and ten encounter animations were prepared for this game.
+The revised spells incorporate edited Kimodo motion. See the credits below.
+No license document was included in the supplied archive. The project owner
+confirmed permission to distribute the model and texture in this public game.
+The CC0 notices above do not apply to this model.
+
+THE FIVE ETERNAL BELLS
+The new character references were produced with OpenAI image generation, including
+a Sora design based on a supplied reference. Tripo Studio v3.5 produced the new
+humanoid meshes and Mixamo-compatible rigs. Bellflower Vale adapts their weights,
+materials and animation using the motion sources credited in this file. Mixamo describes
+the joint layout. No Adobe character or animation download is implied.
+On 8 December 2026 the project owner confirmed public distribution rights for
+the characters, source designs and goblin in this game. No separate license to
+reuse the models is granted by this notice.
+https://www.tripo3d.ai/help/privacy-policy/how-to-use-tripo-models-commercially
+https://studio.tripo3d.ai/sitehost-legal/legal-center/
+Project records are in art/generated and docs/bells-assets.json in the source tree.
+
+
+Five Eternal Bells · Regional markets, terrain and court paintings
+
+The following Poly Haven inputs are dedicated to the public domain under
+CC0 1.0. See https://polyhaven.com/license and
+https://creativecommons.org/publicdomain/zero/1.0/legalcode
+Artists are credited voluntarily. The project resized and encoded material
+maps, normalized and simplified props in Blender, and combined these assets
+with its own lighting and regional artwork. Exact source file URLs and hashes
+are recorded in art/regions/sources.json. No purchase was made.
+
+James Ray Cock · https://polyhaven.com/a/wooden_crate_01
+Kuutti Siitonen · https://polyhaven.com/a/wicker_basket_02
+James Ray Cock · https://polyhaven.com/a/wooden_bucket_01
+Kuutti Siitonen · https://polyhaven.com/a/lambis_shell
+Rico Cilliers · https://polyhaven.com/a/brass_pot_01
+James Ray Cock · https://polyhaven.com/a/wooden_lantern_01
+Aron Łyczek · https://polyhaven.com/a/ceramic_pot
+Kuutti Siitonen · https://polyhaven.com/a/wooden_stool_01
+eye-candy.xyz · https://polyhaven.com/a/forest_floor
+Rob Tuytel · https://polyhaven.com/a/snow_02
+Charlotte Baglioni · https://polyhaven.com/a/volcanic_rock_tiles
+Rob Tuytel · https://polyhaven.com/a/coast_sand_02
+
+OpenAI ImageGen supplied the four original court inlays and the embroidered
+banner atlas. See art/regions/paintings for sources and design notes. CC0 applies
+to the listed Poly Haven inputs and grants no rights in unrelated game assets.
+
+LIVING WORLD MOTION AND FESTIVAL ART
+Quaternius, Universal Animation Library [Standard], CC0 1.0 Universal.
+https://quaternius.com/packs/universalanimationlibrary.html
+https://creativecommons.org/publicdomain/zero/1.0/
+The supplied archive's Godot GLB was sampled and retargeted. The game blends
+17 selected source performances into social gestures, work, movement, reactions
+and spell animations. Source license and extraction script are in art/motion.
+The swallowtail and printed lantern paper use original OpenAI-generated artwork.
+The lantern mesh, wing animation and interactive garden effects are project work.
+These additions do not change the distribution restrictions above.
+
+Bellflower Vale · 3D effects adapted from PixelFX
+Upstream https://github.com/patch-gg/pixelfx/tree/5294518ce7c72e48b6100a744596e0acf57f2826
+Revision 5294518ce7c72e48b6100a744596e0acf57f2826
+
+Bellflower Vale adapts timing, motion curves, palettes and shape construction
+from the following files into animated world-space geometry for Three.js.
+
+src/core/sim.js
+src/fx/arcane/arcane-missiles.js
+src/fx/arcane/spell-charge.js
+src/fx/impacts/hit-spark.js
+src/fx/ice/frost-nova.js
+src/fx/nature/root-snare.js
+src/fx/shadow/shadow-tendrils.js
+src/fx/water/wave-crash.js
+src/fx/fire/fire-ring.js
+
+The Patch Pixel font, gallery and acting framework are not included.
+The upstream license and notices follow in full.
+
+MIT License
+
+Copyright (c) 2026 Patch
+Copyright (c) 2026 Hugo Duprez
+
+Permission is hereby granted, free of charge, to any person obtaining a copy
+of this software and associated documentation files (the "Software"), to deal
+in the Software without restriction, including without limitation the rights
+to use, copy, modify, merge, publish, distribute, sublicense, and/or sell
+copies of the Software, and to permit persons to whom the Software is
+furnished to do so, subject to the following conditions:
+
+The above copyright notice and this permission notice shall be included in all
+copies or substantial portions of the Software.
+
+THE SOFTWARE IS PROVIDED "AS IS", WITHOUT WARRANTY OF ANY KIND, EXPRESS OR
+IMPLIED, INCLUDING BUT NOT LIMITED TO THE WARRANTIES OF MERCHANTABILITY,
+FITNESS FOR A PARTICULAR PURPOSE AND NONINFRINGEMENT. IN NO EVENT SHALL THE
+AUTHORS OR COPYRIGHT HOLDERS BE LIABLE FOR ANY CLAIM, DAMAGES OR OTHER
+LIABILITY, WHETHER IN AN ACTION OF CONTRACT, TORT OR OTHERWISE, ARISING FROM,
+OUT OF OR IN CONNECTION WITH THE SOFTWARE OR THE USE OR OTHER DEALINGS IN THE
+SOFTWARE.
+
+# Notices
+
+**Hugo Duprez.** `src/core/sim.js` and the effects that say so at the top of their file adapt Sprite Fusion's
+open-source pixel art VFX (https://www.spritefusion.com/pixel-art-vfx), Copyright (c) 2026 Hugo Duprez, MIT License.
+
+**Hollow Crown.** `src/core/act.js` adapts how Hollow Crown plays its skills (poses on 12 fps steps, hit-stops, the springy
+straw target), from
+https://github.com/rehan-remade/hollow-crown, Copyright (c) 2026 rehan-remade, MIT License.
+
+**Patch Pixel.** The font in `gallery/fonts` is Patch's own and is not covered by this repository's MIT license. See
+`gallery/fonts/NOTICE.md`.
+
+KIMODO MOTION PASS
+Built with Meta Llama 3. The offline production process uses NomaDamas'
+Kimodo-MLX (MIT), NVIDIA Kimodo SOMA-RP 1.1 and LocalAI's LLM2Vec
+conversion. The game includes edited motion samples and no model weights.
+https://github.com/NomaDamas/kimodo-mlx
+https://huggingface.co/nvidia/Kimodo-SOMA-RP-v1.1
+https://huggingface.co/LocalAI-io/Llama-3-Kimodo-GGML
+See art/motion/kimodo for the prompts, selected takes, versions and licenses.
+The ACCAD and Quaternius motion credits and character distribution restrictions
+above continue to apply.
+
+MANDARIN VOICES   /   普通话配音
+
+Bellflower Vale uses AI-generated Mandarin dialogue made with
+Breeze-TTS-2-mlx-8bit. The project owner confirms written permission
+to use the generated voices in this game. The game includes rendered
+audio only. It grants no separate right to reuse a voice or model.
+
+本游戏的普通话台词由 Breeze-TTS-2-mlx-8bit 合成。
+项目方确认已取得在本游戏中使用合成配音的书面授权。
+游戏仅包含生成的音频，未附带模型或单独的声音使用许可。
+
+BELLFLOWER VALE   /   MUSIC   /   桔梗谷配乐
+
+Music © PeriTune / Sei Mutsuki (むつき醒)
+https://peritune.com/
+Creative Commons Attribution 4.0 International (CC BY 4.0)
+https://creativecommons.org/licenses/by/4.0/
+
+All eight pieces were published before March 2026. PeriTune confirms
+that these works remain available under CC BY 4.0.
+https://peritune.com/about/
+https://peritune.com/blog/2026/03/01/terms-update/
+
+For this game we adjusted levels, smoothed loop boundaries, appended
+a one-second overlap and encoded the free Ogg recordings as stereo AAC.
+Hanagoyomi2 also has a shorter quiet lead and tail. The music edits are
+available under the same license. Keep credit, links and change notes
+when sharing. No endorsement by the composer is implied. This grant
+covers the music only.
+
+八首配乐均由 PeriTune（むつき醒）创作，按 CC BY 4.0 授权。
+游戏版调整了音量和循环接缝，附加一秒重复片段并转为双声道 AAC。
+片尾曲另缩短了首尾静音。转载时请保留署名、链接和改动说明。
+
+桔梗谷  /  vale.m4a  /  Taohua
+https://peritune.com/blog/2021/03/03/taohua/
+https://peritune.com/loop/PerituneMaterial_Taohua_loop.zip
+
+翠林树海  /  forest.m4a  /  Nocturnal Bloom
+https://peritune.com/blog/2024/04/25/nocturnal_bloom/
+https://peritune.com/music/Peritune_Nocturnal_Bloom.zip
+
+霜璃高地  /  frost.m4a  /  Morning Snowfields
+https://peritune.com/blog/2026/01/02/morning_snowfields/
+https://peritune.com/music/Peritune_Morning_Snowfields.zip
+
+烬落火山口  /  forge.m4a  /  Steam Fortress
+https://peritune.com/blog/2020/05/15/steam_fortress/
+https://peritune.com/loop/PerituneMaterial_Steam_Fortress_loop.zip
+
+月照群岛  /  sea.m4a  /  Mystic Tides
+https://peritune.com/blog/2024/07/30/mystic_tides/
+https://peritune.com/music/Peritune_Mystic_Tides.zip
+
+战斗  /  combat.m4a  /  Amenoshita3
+https://peritune.com/blog/2020/08/13/amenoshita3/
+https://peritune.com/loop/PerituneMaterial_Amenoshita3_loop.zip
+
+首领  /  boss.m4a  /  EpicBattle_J
+https://peritune.com/blog/2021/09/16/epicbattle_j/
+https://peritune.com/loop/PerituneMaterial_EpicBattle_J_loop.zip
+
+尾声  /  ending.m4a  /  Hanagoyomi2
+https://peritune.com/blog/2021/03/29/hanagoyomi2/
+https://peritune.com/music/PerituneMaterial_Hanagoyomi2.zip
+
+Lightweight edition. Selected texture maps were re-encoded in WebP at their original dimensions.
