@@ -545,4 +545,18 @@ The new court mosaics and four embroidered banners use original OpenAI
 ImageGen paintings. The region kits also reuse the credited orchard, paving,
 market and terrain sources. The other game asset terms still apply.
 
-Lightweight edition. Selected texture maps were re-encoded in WebP at their original dimensions.
+Rock Boulder Cracked, Poly Haven. Photography by Dimitrios Savva, processing
+by Dario Barresi. CC0 1.0. Albedo and OpenGL normal converted to WebP, normal
+filtered to 1K. Used as a secondary layer on authored pavers and boulders.
+https://polyhaven.com/a/rock_boulder_cracked
+https://polyhaven.com/license
+https://creativecommons.org/publicdomain/zero/1.0/
+
+Daylight panoramas — Greg Zaal, Poly Haven (CC0 1.0)
+Kloofendal 48d Partly Cloudy (Pure Sky)
+https://polyhaven.com/a/kloofendal_48d_partly_cloudy_puresky
+Kloppenheim 06 (Pure Sky)
+https://polyhaven.com/a/kloppenheim_06_puresky
+https://polyhaven.com/license
+Adapted by cropping the upper hemispheres and packing two WebP atlas sizes.
+Wisteria flower atlas — original image produced with OpenAI ImageGen for Bellflower Vale.
