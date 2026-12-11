@@ -17,8 +17,8 @@
     <link rel="preload" href="./flora/orchard.glb" as="fetch" crossorigin />
     <link id="credits" rel="license" href="./THIRD-PARTY.txt" />
     <link rel="icon" href="./bloom.svg" />
-    <script type="module" crossorigin src="./assets/index-BA9f7rWF.js"></script>
-    <link rel="stylesheet" crossorigin href="./assets/index-CfFNDP1c.css">
+    <script type="module" crossorigin src="./assets/index-B3K2DsH8.js"></script>
+    <link rel="stylesheet" crossorigin href="./assets/index-iHvCi3_b.css">
   </head>
   <body>
     <main id="game" aria-label="Bellflower Vale, third-person adventure"></main>
@@ -117,6 +117,11 @@
         <button class="touchOnly" data-action="charge" data-icon="charge" aria-label="Hold for charged cast" hidden><kbd>Charge</kbd></button>
         <button class="touchOnly" data-action="ultimate" data-icon="nova" aria-label="Unleash nova" hidden><kbd>Nova</kbd></button>
       </div>
+      <div id="flightHint" hidden></div>
+      <div id="airGuide">
+        <strong id="altitude"></strong>
+        <span><kbd>Space</kbd> Rise　<kbd>F</kbd> Descend　<kbd>Shift</kbd> Boost</span>
+      </div>
       <div id="hint">
         <kbd>WASD</kbd> Move &nbsp; <kbd>Drag</kbd> Look &nbsp; <kbd>Space</kbd> Jump &nbsp;
         <kbd>Esc</kbd> Controls
@@ -210,6 +215,7 @@
           <p>Drag the stick to move. Ease it forward to walk, push farther to run and reach the rim to sprint.</p>
           <p>Drag the scene to look around. Pinch with two fingers to zoom. Tap the nearby action prompt to interact.</p>
           <p>Hold Cast to chain spells. Tap Jump then Cast for an aerial spell. Dodge and Roll interrupt casting.</p>
+          <p>In the sea or sky, tap Jump twice to swim or glide. Hold Rise or Descend to change height. Tap the landing prompt to touch down.</p>
           <p>Tap the hand to greet or dance. Tap the minimap for quests, saves and travel.</p>
           <p>After earning the Dawn charm, hold Charge until full and release. Tap Nova at full resonance.</p>
         </div>
@@ -220,6 +226,10 @@
           <dd>Drag or arrows / scroll</dd>
           <dt>Jump / dodge</dt>
           <dd>Space / F</dd>
+          <dt>Swim / glide</dt>
+          <dd>Jump twice in the sea or sky</dd>
+          <dt>Rise / descend / land</dt>
+          <dd>Space / F / E</dd>
           <dt>Rolling dodge</dt>
           <dd>Shift + F</dd>
           <dt>Greet / dance</dt>
